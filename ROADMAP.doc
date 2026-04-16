@@ -1,0 +1,73 @@
+{\rtf1\ansi\deff0
+{\fonttbl{\f0 Calibri;}}
+\fs24
+\b Portfolio Website Roadmap (Alisha Gehlot)\b0\par
+\par
+This roadmap is based on your resume reference and requirements:\par
+\pard\li360
+\bullet\tx360 Orange & white color scheme\par
+\bullet\tx360 Tailwind CSS\par
+\bullet\tx360 Mobile responsive\par
+\bullet\tx360 Enlarged profile picture in the hero\par
+\bullet\tx360 Slide navigation: pages move left \u8594? right (animated transitions)\par
+\bullet\tx360 Automated deployment via GitHub + Vercel\par
+\pard\par
+\b Note:\b0 This document is a plan only; no implementation is included.\par
+\par
+\b 1) Content & Information Architecture (from resume)\b0\par
+\pard\li360
+\bullet\tx360 Home/Hero: name, location, email, LinkedIn, enlarged profile photo, CTA buttons\par
+\bullet\tx360 Summary / About\par
+\bullet\tx360 Skills: Python, C/C++, JavaScript, HTML/CSS, Django, React, REST API, Postman\par
+\bullet\tx360 Projects: Clarity Clock; Abrina (Poison Detection)\par
+\bullet\tx360 Experience: IBM PBEL Cloud Computing Internship (Virtual, Jan 2026\u8211?Present)\par
+\bullet\tx360 Education: B.Tech IT (2022\u8211?Present), Higher Secondary (2022), Secondary (2020)\par
+\bullet\tx360 Certifications: AWS Cloud Foundation, Cloud App Dev, Microservices, Python Dev, etc.\par
+\bullet\tx360 Languages: English, Hindi\par
+\bullet\tx360 Soft Skills: communication, teamwork, quick learning, attention to detail, time management, task prioritization\par
+\bullet\tx360 Contact: email, LinkedIn, optional form\par
+\pard\par
+\b 2) UX/UI Requirements (design spec)\b0\par
+\pard\li360
+\bullet\tx360 Theme: white background; soft orange cards; orange borders; orange accents\par
+\bullet\tx360 Cards: rounded corners, soft shadow, clear hierarchy\par
+\bullet\tx360 Mobile-first: stacked sections, touch-friendly controls\par
+\bullet\tx360 Slide transitions: new page slides in from right; previous slides out to left; 250\u8211?450ms\par
+\pard\par
+\b 3) Tech Plan (recommended)\b0\par
+\pard\li360
+\bullet\tx360 Option A: Next.js + Tailwind (best for Vercel)\par
+\bullet\tx360 Option B: Vite + React + Tailwind (lightweight SPA)\par
+\pard\par
+\b 4) Implementation Phases (checklist)\b0\par
+\pard\li360
+\bullet\tx360 Phase 0: Repo setup (README, Tailwind)\par
+\bullet\tx360 Phase 1: UI skeleton (layout + routes/sections)\par
+\bullet\tx360 Phase 2: Content integration (resume sections)\par
+\bullet\tx360 Phase 3: Interactions (slide transitions)\par
+\bullet\tx360 Phase 4: Mobile polish\par
+\bullet\tx360 Phase 5: Deployment automation (GitHub \u8594? Vercel)\par
+\bullet\tx360 Phase 6: Testing\par
+\pard\par
+\b 5) Commands (later, when implementation starts)\b0\par
+\pard\li360
+\bullet\tx360 npm i\par
+\bullet\tx360 npm run dev\par
+\bullet\tx360 npm run build\par
+\pard\par
+\b 6) Deployment (GitHub \u8594? Vercel)\b0\par
+\pard\li360
+\bullet\tx360 Push to GitHub\par
+\bullet\tx360 Import repo in Vercel (New Project)\par
+\bullet\tx360 Preview deploys on PRs; Production on main\par
+\pard\par
+\b 7) Test Plan (manual)\b0\par
+\pard\li360
+\bullet\tx360 Responsive checks (mobile, tablet, desktop)\par
+\bullet\tx360 Hero photo/CTAs visible\par
+\bullet\tx360 Project cards readable and aligned\par
+\bullet\tx360 Slide transitions smooth\par
+\bullet\tx360 Links correct (email/LinkedIn)\par
+\bullet\tx360 Accessibility basics (contrast, focus, keyboard)\par
+\pard\par
+}
